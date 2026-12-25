@@ -364,5 +364,5 @@ class Paystubs():
             pass
 
 # Works as intended 7.29.26
-# test = WCC_Paycheck("data/WCC_paychecks/2557575.pdf")
-# print(test.data)
+#test = WCC_Paycheck("data/WCC_paychecks/2557575.pdf")
+#print(test.data)
